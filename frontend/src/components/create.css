@@ -1,0 +1,11 @@
+.book-creation-main-container{
+  background:linear-gradient(to bottom, #589eda, #a098d5);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  color: rgb(50, 46, 46);
+  font-size: 25px;
+  border-color: blue;
+}
